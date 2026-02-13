@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 7, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/parth/Downloads/expense-tracker-main/expense-tracker-main/src/app/loading.tsx"],"sourcesContent":["// app/loading.tsx (NO \"use client\" here)\nexport default function Loading() {\n  return (\n    <div className=\"fixed inset-0 z-50 flex items-center justify-center bg-black text-white\">\n      <div className=\"text-center space-y-2 animate-pulse\">\n        <h1 className=\"text-2xl font-bold tracking-widest text-purple-400\">\n          EXPENSE TRACKER\n        </h1>\n        <p className=\"text-sm text-gray-300\">Loading page...</p>\n      </div>\n    </div>\n  );\n}\n"],"names":[],"mappings":"AAAA,yCAAyC;;;;;;AAC1B,SAAS;IACtB,qBACE,8OAAC;QAAI,WAAU;kBACb,cAAA,8OAAC;YAAI,WAAU;;8BACb,8OAAC;oBAAG,WAAU;8BAAqD;;;;;;8BAGnE,8OAAC;oBAAE,WAAU;8BAAwB;;;;;;;;;;;;;;;;;AAI7C","debugId":null}}]
+}
